@@ -28,6 +28,3 @@ Thumbs.db
 # Arquivos temporários
 *.tmp
 *.temp
-
-# Arquivos JSON gerados
-produtos.json

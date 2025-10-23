@@ -1,0 +1,44 @@
+[
+  {
+    "name_product": "Tênis New Balance",
+    "price": "256.22",
+    "description": "Liberte seu potencial com o novo tênis New Balance 413v3, projetado para proporcionar uma experiência suave e estável a cada passo. Ideal para corridas, caminhadas ou uso no dia a dia, este modelo conta com um cabedal em tecido, garantindo leveza e conforto.",
+    "photo": "/uploads/1761241950430-tenis-1.png",
+    "id": 19
+  },
+  {
+    "name_product": "Sapatênis Casual Polo",
+    "price": "94.9",
+    "description": "Indicado para os homens que valorizam o estilo, o Tênis da Polo Joy é uma boa pedida para usar no dia-a-dia. Modelo confortável, fabricado em lona de algodão, possui fechamento em cadarço e solado em borracha, que garante melhor aderência ao caminhar.",
+    "photo": "/uploads/1761242195802-tenis-2.png",
+    "id": 98
+  },
+  {
+    "name_product": "DC Shoes Episo",
+    "price": "249.99",
+    "description": "TÊNIS DC SHOES EPISO Tênis com cabedal em lona, construção vulcanizada, reforço no calcanahar para dar mais conforto, peças sobrepostas para maior durabilidade, solado de borracha com alta resistência à abrasão e logo bordado.",
+    "photo": "/uploads/1761245228528-tenis-3.png",
+    "id": 1761245228547
+  },
+  {
+    "name_product": "Redley Originals",
+    "price": "170.91",
+    "description": "Composição cabedal (parte superior): Material têxtil Palmilha: Em EVA; moldada e removível Solado: Borracha antiderrapante Forro: Material têxtil respirável Lingueta: Fina e flexível Cor predominante: Caqui Indicado para: Casual Origem: Nacional Ajuste: Cadarço Idade: Juvenil Peso aproximado: 500g o par nº 32.",
+    "photo": "/uploads/1761245351829-tenis-4.png",
+    "id": 1761245351887
+  },
+  {
+    "name_product": "Fila Lugano 7.0",
+    "price": "539.88",
+    "description": "Suporte e conforto para te acompanhar nos treinos e partidas. O tênis feminino Fila Lugano 7.0 é ideal para quadras rápidas e de paddle. O design clássico em versão renovada é o destaque deste tênis esportivo feminino, que conta com cabedal respirável, entressola macia em EVA e solado que favorece a tração e a durabilidade. O visual clean possibilita diversas combinações, ótima pedida para usar com camiseta ou regata feminina Fila e short-saia. Garanta o seu!",
+    "photo": "/uploads/1761245412244-tenis-5.png",
+    "id": 1761245412278
+  },
+  {
+    "name_product": "Puma Rickie Bdp",
+    "price": "189.99",
+    "description": "Estilo e conforto para seu dia a dia! O Tênis Puma Bdp Masculino, é a escolha certa para quem busca um visual casual e versátil. Com design moderno e acabamento de qualidade, ele combina com qualquer ocasião, proporcionando máximo de conforto e estilo.",
+    "photo": "/uploads/1761246904569-tenis-7.png",
+    "id": 1761246904646
+  }
+]
