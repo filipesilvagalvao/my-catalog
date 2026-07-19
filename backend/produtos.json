@@ -40,5 +40,12 @@
     "description": "Estilo e conforto para seu dia a dia! O Tênis Puma Bdp Masculino, é a escolha certa para quem busca um visual casual e versátil. Com design moderno e acabamento de qualidade, ele combina com qualquer ocasião, proporcionando máximo de conforto e estilo.",
     "photo": "/uploads/1761246904569-tenis-7.png",
     "id": 1761246904646
+  },
+  {
+    "name_product": "Sapato Social",
+    "price": "359.00",
+    "description": "Se você quer conforto e estilo, use este sapato social nos eventos que você estiver. Muita elegância e assertividade.",
+    "photo": "/uploads/1784485457170-sapato-social.avif",
+    "id": 1784485457227
   }
 ]
